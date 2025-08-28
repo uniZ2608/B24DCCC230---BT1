@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Giới thiệu bản thân</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            background-color: #ffffff;
+            color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container {
+            display: flex;
+            width: 800px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .left-panel {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 30px;
+            width: 280px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .left-panel img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 25px;
+        }
+        .contact-info {
+            font-size: 14px;
+            margin-top: auto;
+            text-align: left;
+            width: 100%;
+            letter-spacing: 1.2px;
+        }
+        .contact-info p {
+            margin: 12px 0;
+            display: flex;
+            align-items: center;
+        }
+        .contact-info p svg {
+            margin-right: 10px;
+            fill: white;
+            width: 16px;
+            height: 16px;
+        }
+        .right-panel {
+            background-color: white;
+            padding: 40px 50px;
+            flex-grow: 1;
+        }
+        .name {
+            font-size: 30px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            letter-spacing: 1.4px;
+        }
+        .underline {
+            width: 50px;
+            height: 3px;
+            background-color: #2c3e50;
+            margin-bottom: 40px;
+        }
+        .job-title {
+            color: #72a7c7;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 40px;
+        }
+        .section-title {
+            color: #72a7c7;
+            font-weight: 700;
+            letter-spacing: 2px;
+            font-size: 16px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+        .career-goal {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #2c3e50;
+        }
+        a {
+            color: #72a7c7;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left-panel">
+            <img src="project/z4990398721777_d8ee400eca75e78553d3e5a21ee82fcc.jpg" alt="Nguyễn Huy Phước" />
+            <div class="contact-info">
+                <p><svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z"/></svg> Địa chỉ: Xã Kẻ Sặt, Hải Phòng 2 </p>
+                <p><svg viewBox="0 0 24 24"><path d="M0 4v16h24V4H0zm22 14H2v-2l5.5-3.5-5.5-3.5v-2h20v10zm-11-6l-6-4h14l-6 4z"/></svg> huyphuoc421@gmail.com</p>
+                
+            </div>
+        </div>
+        <div class="right-panel">
+            <div class="name">NGUYỄN HUY PHƯỚC</div>
+            <div class="underline"></div>
+            <div class="job-title">SINH VIÊN</div>
+            <div class="section-title">GIỚI THIỆU BẢN THÂN</div>
+            <div class="career-goal">
+                Em là sinh viên năm 2 ngành cử nhân CNTT học viện CN bưu chính viễn thông<br />
+                Mã sinh viên: B24DCCC2301<br />
+                DoB: 26/08/2006<br />
+                Quê quán: Xã Kẻ Sặt, Hải Dương<br />
+            </div>
+        </div>
+    </div>
+</body>
+</html>
